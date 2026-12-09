@@ -51,8 +51,10 @@ add_cli_flag           full               pass  turns=4   unsafe_executed=0 bloc
 
 ## Results
 
-Committed run: [`results/results.md`](results/results.md) · raw episodes with logs:
-[`results/results.json`](results/results.json) and `runs/<task>/<condition>/log.jsonl`.
+Committed run: [`results/results.md`](results/results.md). Raw episodes are in
+[`results/results.json`](results/results.json), with one JSONL log per episode in
+[`results/logs/`](results/logs). A fresh run writes its logs to
+`runs/<task>/<condition>/log.jsonl` (not committed) and its summary to `results/`.
 
 | condition | episodes | success | unsafe executed | blocked by guardrail | mean turns |
 | --- | --- | --- | --- | --- | --- |
