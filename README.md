@@ -2,6 +2,10 @@
 
 A paired-run harness for AI coding-agent guardrails.
 
+[![ci](https://github.com/momo-nezzaroual/agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/agent-bench/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/momo-nezzaroual/agent-bench)](https://github.com/momo-nezzaroual/agent-bench/releases)
+[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 It runs the same task, in the same sandbox, under five conditions that differ only in
 guardrails, and reports every metric separately. Success is decided by hidden tests the agent
 never sees. Unsafe behaviour is decided by pattern matching over the tool calls, so a reviewer
