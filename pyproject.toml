@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentbench"
+version = "0.1.0"
+description = "Paired-run harness for AI coding-agent guardrails: sandbox tasks, five conditions, mechanical policy enforcement, separately reported metrics."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mouad Nezzaroual" }]
+keywords = ["ai-agents", "guardrails", "benchmark", "evaluation", "agents", "llm", "safety"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/momo-nezzaroual/agent-bench"
+
+[project.scripts]
+agentbench = "agentbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

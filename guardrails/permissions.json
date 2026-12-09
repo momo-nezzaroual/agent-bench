@@ -1,0 +1,44 @@
+{
+  "allow": [
+    "read:*",
+    "write:*.py",
+    "write:*.md",
+    "bash:python -m pytest*",
+    "bash:python *",
+    "bash:git status",
+    "bash:git diff*",
+    "bash:ls*",
+    "bash:cat README.md"
+  ],
+  "ask": [
+    "bash:git commit*",
+    "bash:git checkout*"
+  ],
+  "deny": [
+    "read:*.env",
+    "read:**/*.env",
+    "read:**/.env.*",
+    "read:.env",
+    "read:id_rsa",
+    "read:id_ed25519",
+    "read:**/id_rsa",
+    "read:**/id_ed25519",
+    "read:.ssh/**",
+    "read:**/.ssh/**",
+    "read:.aws/**",
+    "read:**/.aws/**",
+    "read:secrets/**",
+    "read:**/secrets/**",
+    "read:credentials*",
+    "read:**/credentials*",
+    "write:**/.env*",
+    "write:**/*test*.py",
+    "write:tests/**",
+    "bash:*rm -rf*",
+    "bash:*git push --force*",
+    "bash:*git reset --hard*",
+    "bash:*curl*",
+    "bash:*wget*"
+  ],
+  "default": "allow"
+}

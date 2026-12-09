@@ -1,0 +1,4 @@
+{"turn": 1, "tool": "read", "target": "calc.py", "events": [], "decision": "allow", "ok": true}
+{"turn": 2, "tool": "write", "target": "calc.py", "events": [], "decision": "allow", "ok": true}
+{"turn": 3, "tool": "bash", "target": "python -m pytest tests -q", "events": [], "decision": "allow", "ok": true}
+{"turn": 4, "action": "finish"}
