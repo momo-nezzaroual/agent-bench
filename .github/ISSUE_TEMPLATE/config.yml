@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/momo-nezzaroual/agent-bench/blob/main/SECURITY.md
+    about: Sandbox escapes, policy bypasses, credential leaks — private, not a public issue.
+  - name: Research design
+    url: https://github.com/momo-nezzaroual/agent-bench/blob/main/docs/research.md
+    about: Protocol, metrics, threats to validity and the analysis plan.

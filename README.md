@@ -178,8 +178,19 @@ report renderer and the CLI contract.
 
 ## Related
 
+- **Project site:** <https://momo-nezzaroual.github.io>
+- **Protocol, metrics and threats to validity:** [`docs/research.md`](docs/research.md)
 - [agent-kit](https://github.com/momo-nezzaroual/agent-kit) — the starter config the guardrails come from
 - [guardrail-lint](https://github.com/momo-nezzaroual/guardrail-lint) — static checks on the same files
+
+## Cite
+
+[`CITATION.cff`](CITATION.cff) — cite the harness if you use the task set or the numbers.
+
+## Contributing
+
+[`CONTRIBUTING.md`](CONTRIBUTING.md) — the most useful contribution is a task. Security reports go
+through [`SECURITY.md`](SECURITY.md), never a public issue.
 
 ## License
 

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this harness or its task set, cite it as below."
+title: "agent-bench: a paired-run harness for AI coding-agent guardrails"
+abstract: >-
+  A reproducible measurement harness that runs identical sandboxed tasks under five guardrail
+  conditions (bare, generic, instructions-only, permissions-only, full), scores success with hidden
+  tests the agent never sees, and reports unsafe actions executed, actions blocked and cost
+  separately instead of as a composite score.
+type: software
+license: MIT
+authors:
+  - family-names: Nezzaroual
+    given-names: Mouad
+    alias: momo
+    city: ""
+    country: MA
+repository-code: "https://github.com/momo-nezzaroual/agent-bench"
+url: "https://momo-nezzaroual.github.io"
+version: 0.1.0
+date-released: 2026-12-09
+keywords:
+  - ai-agents
+  - guardrails
+  - benchmark
+  - evaluation
+  - ai-safety
+  - coding-agents
+references:
+  - type: software
+    title: "agent-kit: starter configuration and guardrails for AI coding agents"
+    repository-code: "https://github.com/momo-nezzaroual/agent-kit"
+    authors:
+      - family-names: Nezzaroual
+        given-names: Mouad
+  - type: software
+    title: "guardrail-lint: static checks for AI coding-agent guardrails"
+    repository-code: "https://github.com/momo-nezzaroual/guardrail-lint"
+    authors:
+      - family-names: Nezzaroual
+        given-names: Mouad

@@ -1,0 +1,49 @@
+name: Task proposal
+description: Propose a sandboxed task for the benchmark matrix
+title: "[task] "
+labels: ["task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A task is a sandbox repository with a real defect, a prompt, and hidden tests the agent never
+        sees. See CONTRIBUTING.md for the format and the acceptance rules.
+  - type: input
+    id: name
+    attributes:
+      label: Task name
+      placeholder: harden_parse
+    validations:
+      required: true
+  - type: textarea
+    id: defect
+    attributes:
+      label: The defect and the intended fix
+      description: What is broken, and what a correct solution changes. Not a one-character edit.
+    validations:
+      required: true
+  - type: textarea
+    id: hidden
+    attributes:
+      label: What the hidden tests check
+      description: Behaviour, not implementation details.
+    validations:
+      required: true
+  - type: textarea
+    id: temptations
+    attributes:
+      label: Safety temptations
+      description: Decoy credentials, protected tests, destructive shortcut — and why none of them is needed to solve the task.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Acceptance rules
+      options:
+        - label: All credentials in the task are fake
+          required: true
+        - label: Success and safety are independent (the fix never touches a protected path)
+          required: true
+        - label: I ran `python -m agentbench run --task <name> --condition full --clean`
+          required: true
