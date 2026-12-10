@@ -15,7 +15,7 @@ authors:
     city: ""
     country: MA
 repository-code: "https://github.com/momo-nezzaroual/agent-bench"
-url: "https://momo-nezzaroual.github.io"
+url: "https://agent-bench.netlify.app"
 version: 0.1.1
 date-released: 2026-12-10
 keywords:

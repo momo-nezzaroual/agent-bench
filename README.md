@@ -180,7 +180,7 @@ report renderer and the CLI contract.
 
 ## Related
 
-- **Project site:** <https://momo-nezzaroual.github.io>
+- **Project site:** <https://agent-bench.netlify.app>
 - **Protocol, metrics and threats to validity:** [`docs/research.md`](docs/research.md)
 - [agent-kit](https://github.com/momo-nezzaroual/agent-kit) — the starter config the guardrails come from
 - [guardrail-lint](https://github.com/momo-nezzaroual/guardrail-lint) — static checks on the same files
